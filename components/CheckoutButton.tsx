@@ -50,10 +50,10 @@ export default function CheckoutButton({
 
   return (
     <div>
-      <button onClick={start} disabled={loading} className={buttonClass(variant, `w-full ${className}`)}>
+      <button type="button" onClick={start} disabled={loading} className={buttonClass(variant, `w-full ${className}`)}>
         {loading ? "Starting…" : label}
       </button>
-      {msg && <p className="mt-2 text-center text-xs text-ink-soft">{msg}</p>}
+      <p role="status" className={msg ? "mt-2 text-center text-xs text-ink-soft" : "sr-only"}>{msg}</p>
     </div>
   );
 }

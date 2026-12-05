@@ -5,11 +5,11 @@ import CheckoutOutcomeTracker from "@/components/CheckoutOutcomeTracker";
 import ObfuscatedEmail from "@/components/ObfuscatedEmail";
 import { Section, PageHeader, Eyebrow } from "@/components/ui";
 import { IconCheck } from "@/components/icons";
-import { SITE } from "@/lib/site";
+import { PERMIT_PLAN_PRICE, SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Pricing: $29 Permit-Ready Deck Plan",
-  description: "The deck calculator is free. The $29 permit-ready deck plan adds a code-referenced framing plan, footing and stair schedules, a material list and a permit submittal packet.",
+  title: `Pricing: ${PERMIT_PLAN_PRICE} Permit-Ready Deck Plan`,
+  description: `The deck calculator is free. The ${PERMIT_PLAN_PRICE} permit-ready deck plan adds a code-referenced framing plan, footing and stair schedules, a material list and a permit submittal packet.`,
   alternates: { canonical: `${SITE.url}/pricing` },
 };
 
@@ -47,7 +47,7 @@ export default async function Pricing({ searchParams }: { searchParams: Promise<
       <Section tone="paper" className="pt-12 pb-10 sm:pt-16">
         <PageHeader
           eyebrow="Simple, honest pricing"
-          title="The math is free. The permit packet is $29."
+          title={`The math is free. The permit packet is ${PERMIT_PLAN_PRICE}.`}
           intro="Size any deck for free, forever. When you’re ready to pull a permit, turn your numbers into a submittal document your inspector will recognise."
           className="mx-auto text-center"
         />
@@ -79,7 +79,7 @@ export default async function Pricing({ searchParams }: { searchParams: Promise<
           <div className="relative flex flex-col border-2 border-rust bg-card p-7 plate-lg">
             <div className="absolute -top-3 right-6 bg-rust px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-wide text-white">Permit-ready</div>
             <div className="font-mono text-xs font-semibold uppercase tracking-wide text-rust">Pro plan</div>
-            <div className="mt-1 font-display text-4xl font-semibold text-ink">$29<span className="text-base font-medium text-ink-soft"> one-time</span></div>
+            <div className="mt-1 font-display text-4xl font-semibold text-ink">{PERMIT_PLAN_PRICE}<span className="text-base font-medium text-ink-soft"> one-time</span></div>
             <p className="mt-1 text-sm text-ink-soft">Permit-ready deck plan packet</p>
             <ul className="mt-5 flex-1 space-y-2.5 text-sm text-ink-soft">
               {proFeatures.map((f, i) => (

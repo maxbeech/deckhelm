@@ -9,7 +9,7 @@ import { track } from "@/lib/openhelm-analytics";
 import { CALCULATOR_VALUE_EVENT, createResultReporter } from "@/lib/calculator-value";
 import FramingDiagram from "./FramingDiagram";
 import CostBreakdown from "./CostBreakdown";
-import CheckoutButton from "./CheckoutButton";
+import { DeckResultActions } from "./DeckResultActions";
 import type { Focus } from "@/lib/calculators";
 
 const money = (n: number) => "$" + Math.round(n).toLocaleString("en-US");
@@ -171,10 +171,8 @@ export default function DeckCalculator({ initialState, focus }: { initialState?:
         </div>
 
         <div className="rounded-sm border border-line bg-card p-5">
-          <div className="mb-1 flex items-center justify-between">
-            <div className="text-sm font-semibold text-ink">Code-compliant framing plan</div>
-            <button type="button" onClick={() => { track("framing_plan_printed"); window.print(); }} className="text-xs font-medium text-rust hover:text-rust-dark print:hidden">Print / save PDF</button>
-          </div>
+          <h2 className="text-sm font-semibold text-ink">{r.valid ? "Framing plan" : "Framing layout"}</h2>
+          <DeckResultActions deck={{ ...inp, width: sw, projection: sp }} valid={r.valid} />
           <FramingDiagram width={sw} projection={sp} joistCount={r.joistCount}
             postCount={r.postCount} joistSize={r.joistSize} beamSize={r.beamSize} postSpacingIn={r.postSpacingIn} valid={r.valid} />
           <Row label="Joists" value={`${r.joistCount} × ${r.joistSize ?? "—"}`} sub={`${r.joistLinealFt} lin ft`} accent={focus === "joist"} />
@@ -194,19 +192,6 @@ export default function DeckCalculator({ initialState, focus }: { initialState?:
         </div>
 
         <CostBreakdown cost={cost} decking={decking} onDecking={(value) => { markStarted("decking"); setDecking(value); }} />
-
-        {/* Pro upsell: turn this exact deck into a permit-ready packet. */}
-        <div className="flex flex-col gap-3 border border-rust-line bg-rust-tint p-5 sm:flex-row sm:items-center sm:justify-between print:hidden">
-          <div>
-            <div className="text-sm font-semibold text-ink">Need it for a permit?</div>
-            <p className="mt-0.5 text-xs text-ink-soft">
-              Turn this deck into a permit-ready PDF: title block, elevation, framing &amp; footing schedules, code citations.
-            </p>
-          </div>
-          <div className="shrink-0 sm:w-56">
-            <CheckoutButton deck={{ ...inp, width: sw, projection: sp }} label="Create permit-ready PDF · $29" />
-          </div>
-        </div>
 
         {r.warnings.length > 0 && (
           <div className="rounded-sm border border-rose-200 bg-rose-50 p-4 text-sm text-rose-800">

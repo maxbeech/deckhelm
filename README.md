@@ -44,6 +44,7 @@ Live: https://www.deckhelm.com
   drawings, framing/footing/stair schedules, material list, code-citation appendix) generated from
   the buyer's exact deck. Access is granted only after the Stripe session is verified **paid**
   server-side (`app/api/pro/activate` → signed httpOnly cookie, `lib/pro.ts`), then held for life.
+  The calculator puts the free print summary and the priced permit PDF at the top of the framing result. Results outside the calculator's supported design tables show why the paid PDF is unavailable.
 
 None of the above third-party keys are required to run the site; see "Go live" below.
 

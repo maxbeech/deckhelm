@@ -1,3 +1,5 @@
+export const PERMIT_PLAN_PRICE = "$29";
+
 export const SITE = {
   name: "DeckHelm",
   // The hosting ingress redirects the apex to www. Keeping the origin here is

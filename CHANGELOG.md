@@ -1,3 +1,7 @@
+## 2026-12-05
+
+- Put the free print summary and the priced permit PDF together on the calculator result. Show the design limitation when the result falls outside the calculator's tables.
+
 ## 2026-11-06: Exclude seeded calculator examples from value delivery
 
 - Require a real input change and a valid computed result for `calculator_result_viewed`, including cost-material edits.
