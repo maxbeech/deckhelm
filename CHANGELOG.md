@@ -1,3 +1,7 @@
+## 2026-12-05 · Runtime updates
+
+- Update Next.js and Sentry to releases containing the applicable security fixes.
+
 ## 2026-12-05
 
 - Put the free print summary and the priced permit PDF together on the calculator result. Show the design limitation when the result falls outside the calculator's tables.
