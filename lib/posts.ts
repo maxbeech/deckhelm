@@ -189,7 +189,7 @@ export const POSTS: Post[] = [
     "deck footing tributary area",
     "how many bags of concrete for deck footing"
   ],
-  date: "2026-06-14",
+  date: "2026-12-09",
   readMins: 7,
   related: "deck-footing-calculator",
   howTo: false,
@@ -200,7 +200,7 @@ export const POSTS: Post[] = [
     { type: "p", text: "Below, we work through the maths with real numbers, cover how deep footings need to go depending on where you live, and compare poured footings against precast deck blocks and sonotubes." },
     { type: "tldr", items: [
       "Footing size comes from a simple formula: post load divided by soil bearing capacity, using the IRC's presumptive 1,500 psf value for ordinary sand, silt or clay under R507.3.",
-      "Footing depth is set by the local frost line, from about 12 inches in the frost-free South to 36-48 inches across the Midwest and up to 60 inches in the upper Midwest and New England.",
+      "Footing depth is set by the frost depth your jurisdiction lists in its IRC Table R301.2(1) equivalent: 42 inches in LaSalle County, Illinois, for example, and far shallower in frost-free areas.",
       "Tributary area, the share of deck load each post actually carries, is what turns joist and beam spans into a post load figure in pounds.",
       "Even frost-free regions still need footings roughly 12 inches deep to reach firm, undisturbed soil.",
       "Run your own numbers through the [deck footing calculator](/calculators/deck-footing-calculator) rather than copying a neighbour's footing size — soil and frost depth both vary block to block."
@@ -210,8 +210,9 @@ export const POSTS: Post[] = [
     { type: "h2", text: "How Do You Calculate Deck Footing Size?" },
     { type: "p", text: "Once you know a post's tributary area, footing sizing is arithmetic. Say an interior post carries a tributary area of 10ft by 8ft, or 80 square feet. Multiply by the 50 psf design load and that post carries 4,000 lbs. Divide the load by the soil's bearing capacity, 1,500 psf for ordinary soil under the IRC's presumptive value, and you need 2.67 square feet of footing bearing area. For a round footing, that works out to roughly 22 inches in diameter — most builders round up to a standard 24-inch form size for a sensible margin rather than pouring to the exact decimal. The same logic applies to square footings; you're just solving for a side length instead of a diameter." },
     { type: "h2", text: "How Deep Do Deck Footings Need to Go?" },
-    { type: "p", text: "Depth isn't about load at all — it's about frost. Water in the soil expands when it freezes, and if a footing sits above the frost line, that seasonal freeze-thaw cycle can heave it upward a little each winter, cracking the concrete or throwing the deck out of level over a few years. The fix is simple in principle: dig below where the ground actually freezes in your area." },
-    { type: "table", caption: "Typical frost depth ranges by US region (confirm the exact figure with your local building department)", headers: ["Region", "Typical footing depth", "Notes"], rows: [
+    { type: "p", text: "Short answer: exterior footings must sit at least 12 inches below undisturbed ground, and where the ground freezes, the bottom of the footing must reach the frost depth your building department sets. The IRC sets the 12-inch floor in its foundation chapter (R403.1.4) and points to the local frost depth in Table R301.2(1); the deck-specific rules in R507 apply the same logic. Depth isn't about load at all. Water in the soil expands when it freezes, and a footing sitting above the frost line can heave a little each winter, cracking the concrete or throwing the deck out of level over a few years." },
+    { type: "p", text: "The number you dig to is local, not national. A [Lake County, Indiana deck guide](https://www.lakecounty.in.gov/departments/planning-commission/building-department-forms-c/forms/Code%20Requirements%20for%20Design%20and%20Construction%20of%20Residential%20Decks.pdf) lists a 42-inch frost depth but requires post holes at least 36 inches deep, while [LaSalle County, Illinois](https://lasallecountyil.gov/DocumentCenter/View/5456/LaSalle-County-Deck-Guide-PDF) requires footings to reach its 42-inch frost depth. Some jurisdictions set no frost depth at all, and others amend the deck rules outright, so a neighbouring county's figure isn't a safe substitute for yours. Code editions also renumber sections, so check the edition your jurisdiction has adopted; the [Easton, Maryland 2021 IRC deck packet](https://eastonmd.gov/DocumentCenter/View/1806/Deck-Packet---2021-IRC) shows how one town writes the frost requirement into its deck guidance." },
+    { type: "table", caption: "Typical frost depth ranges by US region, for orientation only (the figure your building department lists is the one that counts)", headers: ["Region", "Typical footing depth", "Notes"], rows: [
       ["Frost-free South (e.g. Florida, Gulf Coast)", "~12 in", "Depth is mainly about reaching firm, undisturbed soil, not frost"],
       ["Midwest / Mid-Atlantic", "36-48 in", "Frost heave risk rises significantly with colder winters"],
       ["Upper Midwest / New England", "Up to 60 in", "Among the deepest footing requirements in the country"]
@@ -221,7 +222,7 @@ export const POSTS: Post[] = [
     { type: "h2", text: "How Much Concrete Does a Deck Footing Need?" },
     { type: "p", text: "As a rough rule of thumb, a standard 60 lb bag of ready-mix concrete yields somewhere around 0.45 cubic feet once mixed, though this varies by brand, so always check the figure printed on the bag. A 12-inch-diameter sonotube footing poured 42 inches deep works out to roughly 3.3 cubic feet of concrete, which lands somewhere around seven to eight bags. Wider footings scale up fast: bump the diameter to 24 inches at the same depth and you're closer to four times the volume, simply because footing volume grows with the square of the diameter. Order a little extra rather than running short mid-pour — a partial footing that sits overnight before finishing rarely cures as one solid piece." },
     { type: "h2", text: "Do Footings Need to Be Inspected Before You Pour?" },
-    { type: "p", text: "Yes, in almost every jurisdiction. The inspector checks hole depth against the local frost line, confirms the soil looks firm and undisturbed at the bottom, and verifies footing diameter or form size before you're allowed to pour concrete over it — because once it's poured, nobody can check what's underneath. This step exists for a real reason: the CPSC estimates [around 6,000 people a year are injured](https://www.cpsc.gov/) by structural failure or collapse of a deck, porch, railing or staircase, with roughly 15-20% of those serious enough to need hospitalisation, and undersized or shallow footings are a recurring cause. Skipping the inspection to save a day doesn't remove the risk, it just removes the check that would have caught it." },
+    { type: "p", text: "Yes, in almost every jurisdiction. The inspector checks hole depth against the local frost depth, confirms the soil looks firm and undisturbed at the bottom, and verifies footing diameter or form size before you're allowed to pour concrete over it, because once it's poured nobody can check what's underneath. Skipping the inspection to save a day removes the one check that would catch an undersized or shallow footing before it is buried." },
     { type: "h2", text: "Common Deck Footing Mistakes" },
     { type: "ul", items: [
       "Copying a footing size from another project or a neighbour's deck instead of calculating tributary area and load for your own layout.",

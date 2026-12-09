@@ -28,6 +28,13 @@ const nextConfig: NextConfig = {
         destination: "/blog/deck-footing-size-and-depth",
         permanent: true,
       },
+      // Duplicate of the composite-vs-wood cost guide. Search Console still
+      // lists this path and it returns 404; the cost guide carries the keyword.
+      {
+        source: "/blog/wood-vs-composite-decking",
+        destination: "/blog/composite-decking-vs-wood-cost",
+        permanent: true,
+      },
     ];
   },
   images: {

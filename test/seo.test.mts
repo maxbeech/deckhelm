@@ -38,6 +38,7 @@ for (const [from, to] of [
   ["deck-design-load-requirements", "how-much-weight-can-a-deck-hold"],
   ["deck-board-spacing-guide", "deck-joist-spacing-12-vs-16-vs-24"],
   ["deck-blocks-vs-concrete-footings", "deck-footing-size-and-depth"],
+  ["wood-vs-composite-decking", "composite-decking-vs-wood-cost"],
 ]) {
   check(`retired guide ${from} redirects to a live guide`, redirects.some((r) => r.source === `/blog/${from}` && r.destination === `/blog/${to}` && r.permanent) && POSTS.some((p) => p.slug === to));
 }
