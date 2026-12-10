@@ -3,6 +3,11 @@
 - **Footing guide refresh.** `deck-footing-size-and-depth` now states the code floor (12 inches below undisturbed ground, IRC R403.1.4) and that the real depth is the local frost depth in Table R301.2(1). It cites the Lake County (Indiana) and LaSalle County (Illinois) deck guides and the Easton (Maryland) 2021 IRC deck packet. The unsourced CPSC injury statistic is removed. The visible date moves to 2026-12-09 because the change is substantive. Note: the 2024 IRC text itself was not retrieved; confirm wording against the adopted edition.
 - **Duplicate guide.** `/blog/wood-vs-composite-decking` (404, no source file) now 301s to `/blog/composite-decking-vs-wood-cost`. Added to `next.config.ts` and covered in `test/seo.test.mts`.
 
+
+## 2026-12-10
+
+- Sentry logs quota: the console integration now forwards only `warn` and `error` to Sentry logs. `log` and `info` lines stay in the host logs. The previous setting sent every console line, which used up the shared monthly logs allowance.
+
 ## 2026-12-05 · Runtime updates
 
 - Update Next.js and Sentry to releases containing the applicable security fixes.
