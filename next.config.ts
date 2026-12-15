@@ -35,6 +35,37 @@ const nextConfig: NextConfig = {
         destination: "/blog/composite-decking-vs-wood-cost",
         permanent: true,
       },
+      // Archived legacy drafts (see LEGACY_DRAFT_POSTS) that Search Console still lists as 404.
+      {
+        source: "/blog/deck-cantilever-rules-irc",
+        destination: "/blog/how-far-can-a-deck-joist-span",
+        permanent: true,
+      },
+      {
+        source: "/blog/how-to-waterproof-a-deck",
+        destination: "/blog/deck-repair-cost-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/pressure-treated-lumber-grades-for-decks",
+        destination: "/blog/pressure-treated-lumber-prices-2026",
+        permanent: true,
+      },
+      {
+        source: "/blog/decking-screws-and-fasteners",
+        destination: "/blog/deck-screws-galvanized-vs-stainless",
+        permanent: true,
+      },
+      {
+        source: "/blog/common-deck-repairs",
+        destination: "/blog/deck-repair-cost-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/deck-maintenance-checklist",
+        destination: "/blog/deck-repair-cost-guide",
+        permanent: true,
+      },
     ];
   },
   images: {
