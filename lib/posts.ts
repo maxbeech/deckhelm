@@ -1982,6 +1982,88 @@ export const POSTS: Post[] = [
     { type: "p", text: "To see your own numbers, enter your deck's size and material into the [deck cost calculator](/calculators/deck-cost-calculator). If you are weighing the full project, read [how much does it cost to build a deck](/blog/how-much-does-a-deck-cost) for the wider picture, [composite decking vs wood](/blog/composite-decking-vs-wood-cost) for the material trade-off, and [is it cheaper to build your own deck](/blog/is-it-cheaper-to-build-your-own-deck) before you decide who does the work." },
   ]
 },
+  {
+    slug: "how-many-joists-does-a-deck-need",
+    category: "Academy",
+    title: "How Many Joists Does a Deck Need? A Worked Example",
+    description: "How to count deck joists from the deck width and spacing, with a worked 16 ft example from DeckHelm's framing engine, lineal feet, and what the count leaves out.",
+    keyword: "deck joist calculator",
+    supportingKeywords: [
+      "how many joists do I need",
+      "deck joist count",
+      "joist calculator",
+      "joists needed for a deck",
+      "deck joist spacing calculator",
+      "decking joists size",
+      "deck joist lineal feet",
+      "deck framing calculator",
+      "how many deck joists",
+      "joist spacing 16 on center"
+    ],
+    date: "2026-12-15",
+    readMins: 7,
+    related: "deck-joist-span-calculator",
+    howTo: false,
+    image: "/photos/blog/deck-joist-spacing-12-vs-16-vs-24.webp",
+    imageAlt: "Evenly spaced deck joists in a pressure-treated frame, illustrating how many joists a deck needs",
+    body: [
+      { type: "p", text: "Ask a deck calculator how many joists you need and you get a single number. The arithmetic behind it is short enough to check by hand, and that matters: a count you can reproduce on a notepad is one you can trust before you order lumber. DeckHelm's framing engine counts joists from the deck's width and the spacing you pick, then multiplies by the projection to give the total lineal feet of joist stock. This post shows the exact steps with worked numbers." },
+      { type: "p", text: "Joist count is not the same question as joist span. [How far a deck joist can span](/blog/how-far-can-a-deck-joist-span) decides the size of each board. [Joist spacing](/blog/deck-joist-spacing-12-vs-16-vs-24) decides how close together the boards sit. The count combines the deck width with the spacing to tell you how many boards to buy." },
+      { type: "tldr", items: [
+        "Joist count = deck width in inches divided by the on-centre spacing, rounded up, plus one.",
+        "A 16 ft wide deck at 16 in on centre takes 13 joists, which is 156 lineal feet at a 12 ft projection.",
+        "Moving from 16 in to 24 in cuts the count by about a third, but a 12 ft projection then needs 2x12 joists.",
+        "The count covers field joists only. Rim boards, doubled joists, blocking and waste come on top.",
+        "Check your own width and spacing in the [deck joist span calculator](/calculators/deck-joist-span-calculator) before you order."
+      ]},
+      { type: "h2", text: "The Formula, Step by Step" },
+      { type: "p", text: "The engine works in inches throughout, so the first step is always to convert the deck width. It then divides that width by the joist spacing, rounds the result up to a whole number, and adds one, because a joist sits at each end of the width." },
+      { type: "ol", items: [
+        "Convert the deck width, measured parallel to the house, from feet to inches by multiplying by 12.",
+        "Divide by the on-centre spacing: 12, 16 or 24 inches.",
+        "Round up to a whole number, then add 1 for the joist at the far end.",
+        "Multiply the joist count by the projection in feet to get the lineal feet of joist stock."
+      ]},
+      { type: "h2", text: "Worked Example: A 16 ft Wide Deck at 16 Inches" },
+      { type: "p", text: "Take a deck 16 ft wide along the house, projecting 12 ft out, framed in Southern Pine No.2 with joists at 16 inches on centre. Sixteen feet is 192 inches. Divide 192 by 16 and you get exactly 12 gaps between joists. Add one and the deck needs 13 joists." },
+      { type: "p", text: "Lineal feet is 13 joists multiplied by the 12 ft projection, which gives 156 lineal feet. That is the length of joist stock before any allowance for waste. Because each joist spans the full 12 ft, the same count also tells you how many 12 ft boards to buy." },
+      { type: "p", text: "The joist size is a separate check on the same deck. At 16 inches on centre, a 2x8 reaches 11 ft 10 in, which falls short of 12 ft, so the engine steps up to a 2x10, which reaches 14 ft 0 in. The count and the size both have to pass before the framing is right, and the span table is where the size comes from." },
+      { type: "h2", text: "How the Count Moves With Width and Spacing" },
+      { type: "p", text: "The same formula gives a different answer for every combination of width and spacing. The table below holds the projection at 12 ft and runs five common cases through the engine's rule, with the joist size the span table requires for each." },
+      { type: "table", caption: "Joist count, lineal feet and required joist size for a 12 ft projection, Southern Pine No.2", headers: ["Deck width", "Spacing", "Joists", "Lineal ft", "Joist size needed"], rows: [
+        ["12 ft", "16 in", "10", "120", "2x10"],
+        ["14 ft", "24 in", "8", "96", "2x12"],
+        ["16 ft", "12 in", "17", "204", "2x8"],
+        ["16 ft", "16 in", "13", "156", "2x10"],
+        ["16 ft", "24 in", "9", "108", "2x12"]
+      ]},
+      { type: "p", text: "Two patterns stand out. Stretching the spacing from 16 in to 24 in cuts the 16 ft deck from 13 joists to 9, about a third fewer boards. At a 12 ft projection, though, that stretch moves the size from a 2x10 to a 2x12, which costs more per board, so the saving on count is partly given back on price. Tightening to 12 in adds four joists to the same deck, but it also lets a smaller board do the job: a 2x8 at 12 in reaches 13 ft 1 in, enough for the 12 ft projection with room to spare." },
+      { type: "h2", text: "Choosing the Spacing First" },
+      { type: "p", text: "Spacing is usually set by the decking, not by the joists. The IRC ties the maximum joist spacing to the decking material, so the decking data sheet is the place to start. Diagonal and picture-frame patterns usually need the tighter 12 or 16 in spacing, which pushes the count up, as the [how far a deck joist can span](/blog/how-far-can-a-deck-joist-span) guide explains. Pick the spacing from the decking first, then use the formula to price the framing." },
+      { type: "h2", text: "What the Count Leaves Out" },
+      { type: "p", text: "The formula counts field joists and nothing else. Before you order, add these to your list separately:" },
+      { type: "ul", items: [
+        "Rim or band boards around the outside edge, which are separate pieces from the field joists.",
+        "Doubled joists under a parallel wall, a flush beam line or a stair stringer.",
+        "Blocking and bridging between joists, which the span table does not require but many builders add.",
+        "Waste from cut-offs, bowed boards and splits, often a few percent of the total.",
+        "The ledger board, which is one long board fixed to the house rather than a joist. See [deck ledger board attachment](/blog/deck-ledger-board-attachment) for how it is fixed."
+      ]},
+      { type: "p", text: "None of these is hard to add, but each one changes the order. A doubled joist under a stair stringer, for example, needs extra 2x material beyond the field count, and the cut list is the place to catch it before the lumber yard closes." },
+      { type: "h2", text: "From Joist Count to a Shopping List" },
+      { type: "p", text: "If you buy 12 ft joists, the count is your board count: 13 boards for the 16 ft deck above. If you buy 16 ft stock, you still need 13 boards, but each one leaves 4 ft of offcut. Those offcuts are useful for blocking, so plan the cut list before you buy rather than after. The same logic applies to the decking that goes on top, and the [how many deck boards do you need](/blog/how-many-deck-boards-do-you-need) worked example walks through it." },
+      { type: "h2", text: "Check the Size Before You Order" },
+      { type: "p", text: "A count tells you how many boards; the span table tells you whether each board is big enough. Confirm the joist size for your projection and spacing in [how far a deck joist can span](/blog/how-far-can-a-deck-joist-span), then compare board sizes in [2x8 vs 2x10 deck joists](/blog/2x8-vs-2x10-deck-joists). If a 12 ft projection pushes you toward a 2x12 at 24 in, price both options before you commit, because the cheaper count can still cost more in lumber." },
+      { type: "h2", text: "Where the Rules Come From" },
+      { type: "p", text: "The joist span values and the link between decking and spacing come from IRC Section R507. The [ICC draft of the IRC deck section](https://www.iccsafe.org/wp-content/uploads/bcac/IRC_Section_507_Deck_Strawman_10-22.pdf) sets out the framework, and Washington State publishes its adopted version as [WAC 51-51-0507](https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20%2051%20%20TITLE/WAC%20%2051%20-%2051%20%20CHAPTER/WAC%20%2051%20-%2051%20-0507.htm), which shows how a jurisdiction amends the model text. Table numbers and values move between editions, so confirm the one your building department enforces before you rely on any figure here." },
+      { type: "faq", items: [
+        { q: "Does the joist count include the rim joists?", a: "The count includes a joist at each end of the width. A separate rim or band board around the outside edge is not counted, so add it to your list on its own." },
+        { q: "Why does the count round up rather than to the nearest joist?", a: "Rounding up keeps every gap at or under the chosen spacing, so no bay is wider than the code value. The last gap ends up slightly narrower than the nominal spacing, which is the safe direction." },
+        { q: "Why does a 12 ft projection need a 2x12 at 24 inches?", a: "The IRC table caps a 2x10 at 24 inches on centre at 11 ft 5 in, which is short of 12 ft. A 2x12 reaches 13 ft 6 in at the same spacing, so the larger board is the compliant choice. Tightening to 16 inches also works with a 2x10." },
+        { q: "Is the joist count enough to order lumber?", a: "No. Add the rim boards, doubled joists and blocking you plan to use, then a waste allowance. Check the span table for each board size before you buy." }
+      ]}
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
