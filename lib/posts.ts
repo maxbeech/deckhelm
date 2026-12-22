@@ -2064,6 +2064,102 @@ export const POSTS: Post[] = [
       ]}
     ],
   },
+  {
+    slug: "deck-lumber-calculator",
+    category: "Academy",
+    title: "Deck Lumber Calculator: The Framing List for a 16 ft Deck",
+    description: "How a deck lumber calculator turns width and projection into joists, a beam, posts and decking boards, with worked numbers for three deck sizes.",
+    keyword: "deck lumber calculator",
+    supportingKeywords: [
+      "deck lumber list",
+      "deck framing lumber calculator",
+      "how much lumber for a deck",
+      "deck framing material list",
+      "deck joist beam post calculator",
+      "lineal feet of deck framing",
+      "deck framing takeoff",
+      "how many 2x10 for a deck",
+      "deck lumber takeoff"
+    ],
+    date: "2026-12-22",
+    readMins: 7,
+    related: "deck-material-calculator",
+    howTo: false,
+    image: "/photos/blog/what-size-beam-for-a-deck.webp",
+    imageAlt: "Pressure-treated beam and posts framing a deck, illustrating the framing lumber a deck calculator lists",
+    body: [
+      { type: "p", text: "A deck framing list is where orders go wrong, because every piece depends on the one before it. The joist count sets the decking length, the joist span sets the beam, and the beam sets the posts. DeckHelm's framing engine runs that chain from four inputs: deck width, projection, joist spacing and lumber species. This post takes the engine's outputs for a 16 ft by 12 ft deck and shows where each number comes from, so you can check the list on paper before you buy anything." },
+      { type: "p", text: "It is a takeoff, not a permit set. It lists the pieces the IRC prescriptive tables call for at the sizes the calculator selects. It does not replace your building department's review or an engineer's sign-off for a heavy load. For the joist size on its own, read [how far a deck joist can span](/blog/how-far-can-a-deck-joist-span). For the count alone, read [how many joists a deck needs](/blog/how-many-joists-does-a-deck-need)." },
+      { type: "tldr", items: [
+        "Width, projection and spacing fix the joist count, joist size, beam and post count. Everything else follows from them.",
+        "A 16 ft by 12 ft deck at 16 inches on centre takes 13 joists, 2x10, 156 lineal feet, with a beam of two 2x8s and four 6x6 posts.",
+        "Lineal feet is the length you use, not the length you buy. Joist stock bought in 16 ft lengths leaves offcuts.",
+        "The calculator does not count rim boards, blocking or doubled joists. Add those yourself."
+      ]},
+      { type: "h2", text: "The Pieces a Deck Frame Needs" },
+      { type: "p", text: "A complete framing order has six groups of pieces. The calculator covers the first four. The last two you add yourself." },
+      { type: "ul", items: [
+        "Field joists, running from the ledger to the outside edge, sized from the span table.",
+        "A beam under the joists, built from two or three plies, carrying them to the posts.",
+        "Posts, one at each beam support point, running down to the footings.",
+        "The ledger, one board fixed to the house across the full width. See [deck ledger board attachment](/blog/deck-ledger-board-attachment) for how it is fixed.",
+        "Rim or band boards around the open edges. The calculator does not count these.",
+        "Blocking between joists, and any doubled joists under a parallel wall or stair stringer. The calculator does not count these either."
+      ]},
+      { type: "p", text: "Decking boards come from the [deck material calculator](/calculators/deck-material-calculator), which runs off the same deck area." },
+      { type: "h2", text: "How Each Number Is Reached" },
+      { type: "ol", items: [
+        "Joists: the width in inches divided by the spacing, rounded up, plus one. The size is the smallest joist whose span value at that spacing clears the projection.",
+        "Beam: the smallest beam that allows at least 72 inches between posts at that joist span. The calculator then reads the post spacing that beam actually allows.",
+        "Posts: the width in inches divided by the allowed beam spacing, rounded up, plus one, and never fewer than two.",
+        "Decking: the area multiplied by 12 and divided by 5.75 inches of board coverage (a 5.5 inch board and a quarter inch gap), plus 10 percent for waste. Divide that by 16 and round up for the count of 16 ft boards."
+      ]},
+      { type: "p", text: "The beam step is the one people miss. The 72 inch target only chooses the beam. The post count then uses the spacing that the chosen beam allows, which can be wider, so the beam row and the post row move together. The [what size beam for a deck](/blog/what-size-beam-for-a-deck) guide explains the table the beam is read from." },
+      { type: "h2", text: "Worked Example: A 16 ft by 12 ft Deck" },
+      { type: "p", text: "Take a deck 16 ft wide along the house and 12 ft out, with joists at 16 inches on centre, Southern Pine No. 2 and a deck surface 5 ft above grade. The results panel reads: joists 13 × 2x10, 156 lin ft; beam 2 × 2x8; support posts 4 × 6x6, 5 ft 4 in apart. Here is where each one comes from." },
+      { type: "p", text: "Joists. Sixteen feet is 192 inches. Divide by 16 and you get 12 spaces, plus one, so 13 joists. Thirteen joists at 12 ft each is 156 lineal feet. At 16 inches on centre a 2x8 spans 11 ft 10 in, which is short of 12 ft, so the calculator steps up to a 2x10, which spans 14 ft 0 in." },
+      { type: "p", text: "Beam. At a 12 ft joist span the beam table reads 58 inches for two 2x6s and 74 inches for two 2x8s. The first size that clears 72 inches is two 2x8s, so that is the beam." },
+      { type: "p", text: "Posts. Divide 192 inches by the 74 inch allowed spacing. That gives 2.6, which rounds up to 3, plus one, so 4 posts. Spread evenly, they sit 64 inches apart, which is 5 ft 4 in and inside the 74 inch limit." },
+      { type: "p", text: "Decking. The deck is 192 square feet. 192 × 12 ÷ 5.75 × 1.1 gives 441 lineal feet of board, which is 28 boards of 16 ft after rounding up (441 ÷ 16 is 27.6). The calculator's screw count is 3.5 per square foot, so this deck takes 672 screws." },
+      { type: "h2", text: "The Order, Piece by Piece" },
+      { type: "p", text: "The count is the easy part. The order depends on which lengths you can buy." },
+      { type: "ul", items: [
+        "Joists: 13 pieces at 12 ft. If you buy 16 ft stock, each stick gives one 12 ft joist with a 4 ft offcut, so you buy 13 sticks, which is 208 lineal feet rather than 156. Some offcuts can serve as blocking if they are the right depth.",
+        "Beam: two 2x8s, each as long as the width, so 2 × 16 ft gives 32 lineal feet. The calculator reports the beam size and the post count, not the length, so this figure is width arithmetic.",
+        "Ledger: one 16 ft board, the full width of the house attachment.",
+        "Posts: four 6x6 posts, each cut to the deck height plus the depth set in the footing.",
+        "Decking: 28 boards at 16 ft, from the material calculator."
+      ]},
+      { type: "p", text: "Buy one species and one grade for the whole frame. The span tables assume it, so buy the framing and the decking from the same lumber run." },
+      { type: "h2", text: "Three Deck Sizes Side by Side" },
+      { type: "p", text: "The same inputs run for three common sizes. Each row comes from the calculator's own functions at 16 inches on centre, Southern Pine No. 2 and a 5 ft deck height." },
+      { type: "table", caption: "Framing and decking takeoff at 16 in on centre, Southern Pine No. 2, 5 ft deck height", headers: ["Deck (width × projection)", "Joists", "Joist lineal ft", "Beam", "Posts", "Decking boards (16 ft)"], rows: [
+        ["12 ft × 10 ft", "10 × 2x8", "100", "2 × 2x8", "3, 6 ft apart", "18"],
+        ["16 ft × 12 ft", "13 × 2x10", "156", "2 × 2x8", "4, 5 ft 4 in apart", "28"],
+        ["20 ft × 14 ft", "16 × 2x10", "224", "2 × 2x10", "4, 6 ft 8 in apart", "41"]
+      ]},
+      { type: "p", text: "Two things move the list most. Projection drives the joist size and the beam: going from 12 ft to 14 ft out turns the beam from two 2x8s into two 2x10s on the 20 ft deck. Width drives the joist count and the post spacing, while width times projection drives the decking." },
+      { type: "h2", text: "What the Count Leaves Out" },
+      { type: "p", text: "The calculator is deliberately narrow. Add these before the order goes in:" },
+      { type: "ul", items: [
+        "Rim or band boards around the open edges, and the end pieces that close the joist ends.",
+        "Doubled joists under any parallel wall, flush beam or stair stringer.",
+        "Blocking between joists, which the span table does not require but many builders add.",
+        "Hangers, bolts, screws and flashing for the joists, beam and posts.",
+        "Waste from splits, bowed boards and cut-offs, which is worth budgeting as a few percent of the total."
+      ]},
+      { type: "h2", text: "Check the Sizes Against the Code" },
+      { type: "p", text: "The calculator's span values are transcribed from the IRC prescriptive tables for No. 2 grade lumber, as the [methodology page](/methodology) explains. Table numbers and titles change between code editions, so the same table can carry a different number in another edition. The [ICC draft of the IRC deck section](https://www.iccsafe.org/wp-content/uploads/bcac/IRC_Section_507_Deck_Strawman_10-22.pdf) lays out the structure, the [AWC DCA6 guide](https://awc.org/publications/dca6-prescriptive-residential-wood-deck-guide-updates-errata/) carries the updates and errata, and JLC's piece on [right-sizing deck beams](https://www.jlconline.com/deck-builder/right-sizing-deck-beams_o/) walks through the beam logic. Confirm the edition your building department enforces before you order." },
+      { type: "h2", text: "Questions People Ask" },
+      { type: "faq", items: [
+        { q: "How many joists does a 16 ft deck need?", a: "At 16 inches on centre the calculator gives 13 joists for a 16 ft width, counting the joist at the far end. At 12 inches it gives 17. Each joist is as long as the projection." },
+        { q: "Does the deck lumber calculator count rim boards?", a: "No. It counts the field joists, the beam, the posts and the decking boards. Rim boards, blocking, doubled joists and hardware sit on top of the count and need their own line on the list." },
+        { q: "Why does the beam change when I change the projection?", a: "The beam carries the joists, so the span it sees is the projection. A longer projection means a longer joist span, which lowers the allowed post spacing and can change the beam. At 12 ft the calculator uses two 2x8s. At 14 ft it uses two 2x10s." },
+        { q: "How many 16 ft boards do I need for the decking?", a: "The material calculator takes the deck area, works out the lineal feet of board at 5.75 inches of coverage per board, adds 10 percent for waste and divides by 16. For a 16 ft by 12 ft deck that is 441 lineal feet, or 28 boards." },
+        { q: "Should I buy the joists in 16 ft lengths?", a: "Only if the offcuts are useful to you. For 12 ft joists, 16 ft stock leaves a 4 ft offcut on each piece, so you buy more lineal feet than the calculator reports. Plan the offcuts for blocking before you buy." }
+      ]}
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
