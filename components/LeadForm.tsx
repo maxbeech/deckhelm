@@ -32,9 +32,13 @@ export default function LeadForm() {
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    // Capture the form before any await: React nulls e.currentTarget once the
+    // event has been dispatched, so reading it after the fetch throws and the
+    // catch below reports a network error for a lead the server accepted.
+    const form = e.currentTarget;
     setSubmitting(true);
     setResult(null);
-    const fd = new FormData(e.currentTarget);
+    const fd = new FormData(form);
     const payload = Object.fromEntries(fd.entries());
     try {
       const res = await fetch("/api/lead", {
@@ -46,7 +50,7 @@ export default function LeadForm() {
       if (res.ok) {
         track("lead_form_submitted");
         setResult({ ok: true, message: "Got it. We'll be in touch about contractors in your area." });
-        e.currentTarget.reset();
+        form.reset();
       } else {
         // A handled failure (validation, 503 unconfigured, upstream error), not
         // a thrown exception — still worth a low-severity Sentry breadcrumb so a
