@@ -1,3 +1,7 @@
+## 2026-12-25: Sentry filters
+
+- Scanner errors are now filtered by the shared rule (`lib/sentry-probe-noise.ts`). Before, any error on a request carrying the middleware exploit header or a made-up `Next-Action` id was dropped, so anybody could hide a fault by sending one. Now only Next.js's own refusals are dropped, on a page render or action, with no code of ours on top.
+
 ## 2026-12-25: Sentry fixes (DECKHELM_WEB-4, 6, 7)
 
 - **Lead form.** A typo in the email (`a@b`) is now stopped by the input itself, and 4xx refusals are shown to the visitor without being sent to Sentry. 5xx failures still are.
