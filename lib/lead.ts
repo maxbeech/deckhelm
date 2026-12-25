@@ -5,7 +5,9 @@ export interface LeadInput {
   projectType: string; budget: string; timeline: string; details: string;
 }
 
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+// Also the input's `pattern`, so the browser and the server agree on what an email is.
+export const EMAIL_PATTERN = "[^\\s@]+@[^\\s@]+\\.[^\\s@]+";
+const EMAIL_RE = new RegExp(`^${EMAIL_PATTERN}$`);
 const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 
 export function isHoneypotFilled(body: Record<string, unknown>): boolean {

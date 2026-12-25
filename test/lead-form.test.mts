@@ -13,6 +13,7 @@
 // source and asserts that no `e.currentTarget` appears after the first await.
 // Run: npm test
 import { readFileSync } from "node:fs";
+import { EMAIL_PATTERN } from "../lib/lead.ts";
 
 let pass = 0, fail = 0;
 function check(name: string, cond: boolean, detail = "") {
@@ -43,6 +44,16 @@ check(
   /const\s+form\s*=\s*e\.currentTarget/.test(body) && /form\.reset\(\)/.test(afterAwait),
   `\n  expected: const form = e.currentTarget (before await) and form.reset() after success`,
 );
+
+// DECKHELM_WEB-4: a visitor's typo was filed as a Sentry issue.
+check(
+  "only our own failures (5xx) are sent to Sentry, not validation refusals",
+  /if \(res\.status >= 500\) \{\s*Sentry\.captureMessage/.test(body),
+  `\n  expected: captureMessage guarded by res.status >= 500, body:\n${body}`,
+);
+const emailShape = new RegExp(`^(?:${EMAIL_PATTERN})$`, "v");
+check("the email input pattern refuses a@b before it is sent", !emailShape.test("a@b") && emailShape.test("a@b.co"));
+check("the email input uses that pattern", /type="email" pattern=\{EMAIL_PATTERN\}/.test(src));
 
 console.log(`\nlead-form: ${pass} passed, ${fail} failed`);
 if (fail) process.exit(1);

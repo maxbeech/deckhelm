@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import * as Sentry from "@sentry/nextjs";
 import { US_STATES } from "@/lib/frost";
 import { track } from "@/lib/openhelm-analytics";
+import { EMAIL_PATTERN } from "@/lib/lead";
 
 const PROJECT_TYPES = [
   "New deck construction",
@@ -52,10 +53,12 @@ export default function LeadForm() {
         setResult({ ok: true, message: "Got it. We'll be in touch about contractors in your area." });
         form.reset();
       } else {
-        // A handled failure (validation, 503 unconfigured, upstream error), not
-        // a thrown exception — still worth a low-severity Sentry breadcrumb so a
-        // spike in failed submissions is visible without a user ever reporting it.
-        Sentry.captureMessage(`Lead form submission rejected: ${data.error ?? "unknown"}`, "warning");
+        // A 4xx is the server asking the visitor to correct something: it is
+        // shown below and counted in analytics, and is nobody's bug
+        // (DECKHELM_WEB-4). Our own failures (5xx) still go to Sentry.
+        if (res.status >= 500) {
+          Sentry.captureMessage(`Lead form submission rejected: ${data.error ?? "unknown"}`, "warning");
+        }
         track("lead_form_submit_failed", { reason: data.error ?? "rejected", status: res.status });
         setResult({ ok: false, message: data.error ?? "Something went wrong. Please try again." });
       }
@@ -94,7 +97,8 @@ export default function LeadForm() {
         </label>
         <label className="block">
           <span className="block text-sm font-medium text-ink">Email</span>
-          <input required name="email" type="email" maxLength={320} className={ctl} />
+          {/* The same shape lib/lead.ts accepts, so "a@b" is stopped here. */}
+          <input required name="email" type="email" pattern={EMAIL_PATTERN} maxLength={320} className={ctl} />
         </label>
       </div>
       <div className="grid grid-cols-2 gap-4">

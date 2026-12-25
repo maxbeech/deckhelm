@@ -1,3 +1,8 @@
+## 2026-12-25: Sentry fixes (DECKHELM_WEB-4, 6, 7)
+
+- **Lead form.** A typo in the email (`a@b`) is now stopped by the input itself, and 4xx refusals are shown to the visitor without being sent to Sentry. 5xx failures still are.
+- **removeChild on blog pages.** Raised only by the SEBot audit crawler, which strips elements from the page before React finishes with it. Errors raised by software we do not ship are no longer filed (`lib/sentry-client-noise.ts`, shared with the other products).
+
 ## 2026-12-09: Content lifecycle pass (footing refresh, duplicate guide redirect)
 
 - **Footing guide refresh.** `deck-footing-size-and-depth` now states the code floor (12 inches below undisturbed ground, IRC R403.1.4) and that the real depth is the local frost depth in Table R301.2(1). It cites the Lake County (Indiana) and LaSalle County (Illinois) deck guides and the Easton (Maryland) 2021 IRC deck packet. The unsourced CPSC injury statistic is removed. The visible date moves to 2026-12-09 because the change is substantive. Note: the 2024 IRC text itself was not retrieved; confirm wording against the adopted edition.
