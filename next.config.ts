@@ -35,6 +35,13 @@ const nextConfig: NextConfig = {
         destination: "/blog/composite-decking-vs-wood-cost",
         permanent: true,
       },
+      {
+        // Search Console still lists this retired duplicate cost URL. The
+        // whole-project cost guide is the strongest live destination.
+        source: "/blog/how-much-does-it-cost-to-build-a-deck",
+        destination: "/blog/how-much-does-a-deck-cost",
+        permanent: true,
+      },
     ];
   },
   images: {

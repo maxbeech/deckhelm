@@ -1586,8 +1586,8 @@ export const POSTS: Post[] = [
 {
   slug: "stair-stringer-calculator-guide",
   category: "Academy",
-  title: "Stair Stringer Calculator: How to Work Out Rise & Run",
-  description: "Learn the exact rise-and-run maths behind deck stair stringers, from riser height to Pythagorean stringer length, with a full worked example.",
+  title: "Stair Stringer Calculator: Calculate Rise, Run & Stringer Length",
+  description: "Calculate deck stair risers, treads, total run and stringer length with a worked example and IRC sizing checks.",
   keyword: "stair calculator",
   supportingKeywords: [
     "stair stringers",
@@ -1601,14 +1601,14 @@ export const POSTS: Post[] = [
     "stair stringer layout",
     "deck stair stringer spacing"
   ],
-  date: "2026-09-29",
+  date: "2026-12-29",
   readMins: 11,
   related: "deck-stair-calculator",
   howTo: true,
   image: "/photos/blog/stair-stringer-calculator-guide.webp",
   imageAlt: "A wooden outdoor staircase framed by lush garden greenery, descending from a raised deck",
   body: [
-    { type: "p", text: "Getting deck stairs wrong is one of the fastest ways to fail a building inspection, or worse, hurt someone. A good [stair calculator](/calculators/deck-stair-calculator) turns rise-and-run guesswork into a repeatable formula, so every riser lands within the same fraction of an inch and the stringers cut clean the first time. This guide walks through the full maths behind our deck stair calculator: how to measure total rise, work out riser height, count treads, and calculate the exact stringer cut length using the Pythagorean theorem. By the end you will be able to lay out a compliant staircase by hand, then use the calculator to double-check every number before you cut a single board." },
+    { type: "p", text: "To lay out a deck stair stringer, measure the finished vertical rise, choose a riser count that divides it evenly, then calculate the tread count and total run before drawing the diagonal. For example, a 42-inch rise divided into 6 risers gives 7 inches per riser; with 5 treads at a 10-inch run, the stringer diagonal is √(42² + 50²), or about 65.3 inches before allowing for the top and bottom cuts. The [deck stair calculator](/calculators/deck-stair-calculator) checks those numbers for you. Under the 2021 IRC, risers may be no more than 7¾ inches and treads at least 10 inches deep, with no more than ⅜ inch variation within a flight; local adoption and amendments control, so verify the edition your building department enforces in the [ICC code text](https://codes.iccsafe.org/content/IRC2021V3.0/chapter-3-building-planning)." },
     { type: "tldr", items: [
       "Divide total rise by 7.25 inches, then round up, to get a starting riser count that keeps every riser at or under the 7.75-inch IRC maximum.",
       "Tread count is always one fewer than riser count; multiply tread count by a 10-11 inch tread run to get total run.",

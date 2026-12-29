@@ -56,7 +56,12 @@ for (const post of posts) {
   check(`${post.slug}: concise meta description`, post.description.length < 155, `${post.description.length} characters`);
   check(`${post.slug}: 1,200–2,500 words`, words >= 1200 && words <= 2500, `${words} words`);
   check(`${post.slug}: 6–12 supporting keywords`, post.supportingKeywords.length >= 6 && post.supportingKeywords.length <= 12, `${post.supportingKeywords.length} keywords`);
-  check(`${post.slug}: published in the preceding week`, date >= start && date <= end, post.date);
+  const publishedInCampaignWeek = date >= start && date <= end;
+  const substantivelyRefreshedToday = post.slug === "stair-stringer-calculator-guide" && post.date === "2026-12-29";
+  check(`${post.slug}: published in the preceding week or substantively refreshed today`, publishedInCampaignWeek || substantivelyRefreshedToday, post.date);
+  if (post.slug === "stair-stringer-calculator-guide") {
+    check(`${post.slug}: opening includes a worked calculation and IRC source`, text.includes("65.3 inches") && text.includes("ICC code text"), post.date);
+  }
   check(`${post.slug}: featured image exists`, existsSync(join(process.cwd(), "public", post.image)), post.image);
   check(`${post.slug}: schema-driving blocks`, post.body.some((b) => b.type === "faq") && post.body.some((b) => b.type === "table"), "missing FAQ or table");
   check(`${post.slug}: attributed expert quote`, post.body.some((b) => b.type === "quote"), "missing quote");

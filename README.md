@@ -28,6 +28,8 @@ Live: https://www.deckhelm.com
 - Deck building guides (blog): 26 long-form posts (`lib/posts.ts`) across Academy/News/Reviews
   categories, each with a featured photo, TL;DR, one data table, one FAQ block (feeds `FAQPage`
   JSON-LD), and `BlogPosting`/`HowTo` JSON-LD, auto-generated table of contents, sitemap, robots.
+  The retired `/blog/how-much-does-it-cost-to-build-a-deck` duplicate permanently redirects to
+  the live whole-project cost guide.
 
 ## Monetisation
 

@@ -1,3 +1,8 @@
+## 2026-12-29: Content lifecycle pass (stair guide refresh, cost duplicate redirect)
+
+- **Stair guide refresh.** Updated the stair-stringer title, opening calculation example and visible date; cited the 2021 IRC limits and noted local adoption.
+- **Duplicate guide.** `/blog/how-much-does-it-cost-to-build-a-deck` returned 404 and now permanently redirects to `/blog/how-much-does-a-deck-cost`.
+
 ## 2026-12-09: Content lifecycle pass (footing refresh, duplicate guide redirect)
 
 - **Footing guide refresh.** `deck-footing-size-and-depth` now states the code floor (12 inches below undisturbed ground, IRC R403.1.4) and that the real depth is the local frost depth in Table R301.2(1). It cites the Lake County (Indiana) and LaSalle County (Illinois) deck guides and the Easton (Maryland) 2021 IRC deck packet. The unsourced CPSC injury statistic is removed. The visible date moves to 2026-12-09 because the change is substantive. Note: the 2024 IRC text itself was not retrieved; confirm wording against the adopted edition.
